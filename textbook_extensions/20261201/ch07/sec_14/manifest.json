@@ -1,0 +1,38 @@
+[
+  {
+    "file_name": "README.md",
+    "version": "20261201",
+    "experiment_id": "ch07-sec14-denominator-explanation-v2",
+    "created_date": "2026-12-01",
+    "source": "User textbook supplement 20261127, edited 20261201",
+    "bytes": 1272,
+    "sha256": "cf296f5391d262e1765f7b8873bb3cee937f54c461cf859fb910a32a44815816",
+    "license": "No separate open-source license specified; user-authorized publication of original educational code/results",
+    "visibility": "public",
+    "original_location": "textbook supplement ch07/sec14"
+  },
+  {
+    "file_name": "metric_averages.ipynb",
+    "version": "20261201",
+    "experiment_id": "ch07-sec14-denominator-explanation-v2",
+    "created_date": "2026-12-01",
+    "source": "User textbook supplement 20261127, edited 20261201",
+    "bytes": 175664,
+    "sha256": "3161fe0edd94943863363a9417c5e81d4509ae7363b860457594b1855f7e9c0f",
+    "license": "No separate open-source license specified; user-authorized publication of original educational code/results",
+    "visibility": "public",
+    "original_location": "textbook supplement ch07/sec14"
+  },
+  {
+    "file_name": "metric_averages.py",
+    "version": "20261201",
+    "experiment_id": "ch07-sec14-denominator-explanation-v2",
+    "created_date": "2026-12-01",
+    "source": "User textbook supplement 20261127, edited 20261201",
+    "bytes": 2821,
+    "sha256": "59e6bfc882a35adf238e1ee70151b99c2701b2f5707da1a7645c14ce91fd5be4",
+    "license": "No separate open-source license specified; user-authorized publication of original educational code/results",
+    "visibility": "public",
+    "original_location": "textbook supplement ch07/sec14"
+  }
+]
