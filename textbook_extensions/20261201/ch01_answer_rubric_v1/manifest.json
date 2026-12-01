@@ -1,0 +1,26 @@
+[
+  {
+    "file_name": "README.md",
+    "version": "20261201-2252",
+    "experiment_id": "ch01-answer-rubric-v1",
+    "created_date": "2026-12-01",
+    "source": "existing public questions; original educational explanations; prior measured outputs reused",
+    "bytes": 816,
+    "sha256": "479bfc50be320022ff2a44c060b40c3d25c2125dae6fd9cda8d5a922a3d5253a",
+    "license": "author educational material; existing rights retained, no new license grant",
+    "visibility": "public educational supplement",
+    "original_location": "textbook_extensions/20261201/ch01_answer_rubric_v1/README.md"
+  },
+  {
+    "file_name": "ch01_answers_rubric.md",
+    "version": "20261201-2252",
+    "experiment_id": "ch01-answer-rubric-v1",
+    "created_date": "2026-12-01",
+    "source": "existing public questions; original educational explanations; prior measured outputs reused",
+    "bytes": 9359,
+    "sha256": "0718a824c5f020e4471419a608283bb57e5bbd1daa544a3bd74dc6db43642736",
+    "license": "author educational material; existing rights retained, no new license grant",
+    "visibility": "public educational supplement",
+    "original_location": "textbook_extensions/20261201/ch01_answer_rubric_v1/ch01_answers_rubric.md"
+  }
+]
