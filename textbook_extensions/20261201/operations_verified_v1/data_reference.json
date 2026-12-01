@@ -1,0 +1,15 @@
+{
+  "file_name": "data/serving.csv",
+  "archive_action": "REUSE_EXISTING_GIT_OBJECT; no duplicate byte upload",
+  "sha256": "69d5c7f43cafdfc91fe607b9d402917892060415110b725f8c02eb0532145ada",
+  "bytes": 18854,
+  "rows": 360,
+  "columns": [
+    "x0",
+    "x1",
+    "x2",
+    "target"
+  ],
+  "source": "existing original synthetic course data; no new fit or external measurements",
+  "download_url": "https://github.com/leesang64/ai-course-datasets/blob/e4ad46532f07876c4691c55ef593391232ced34b/textbook_extensions/20261016/ch13/data/serving.csv"
+}

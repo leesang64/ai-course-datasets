@@ -1,0 +1,112 @@
+{
+  "scope": "loopback child-process teaching server only",
+  "model_sha256": "7bcc8e040b4d60ca8cd830d4a3a1f6cdd4c08bcf03060336c12756edef8bb27c",
+  "training_performed": false,
+  "checks": [
+    {
+      "case": "valid",
+      "status": 200
+    },
+    {
+      "case": "missing_auth",
+      "status": 401
+    },
+    {
+      "case": "wrong_auth",
+      "status": 401
+    },
+    {
+      "case": "missing_column",
+      "status": 400
+    },
+    {
+      "case": "invalid_json",
+      "status": 400
+    },
+    {
+      "case": "unknown_path",
+      "status": 404
+    }
+  ],
+  "concurrent": [
+    {
+      "index": 0,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 1,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 2,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 3,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 4,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 5,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 6,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 7,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 8,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 9,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 10,
+      "status": 200,
+      "max_abs_diff": 0.0
+    },
+    {
+      "index": 11,
+      "status": 200,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "metrics": {
+    "post_requests": 18,
+    "status_counts": {
+      "200": 13,
+      "401": 2,
+      "400": 2,
+      "404": 1
+    },
+    "log_rows": 18,
+    "boot_id": "0e18106b2eba436ebb5336750d719f79",
+    "model_sha256": "7bcc8e040b4d60ca8cd830d4a3a1f6cdd4c08bcf03060336c12756edef8bb27c",
+    "max_inflight": 2
+  },
+  "outage_observed": true,
+  "first_pid": 16,
+  "second_pid": 42,
+  "new_boot_id": true,
+  "restart_max_abs_diff": 0.0,
+  "children_stopped": true
+}

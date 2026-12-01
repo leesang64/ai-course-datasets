@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ node [shape=box,fontname="DejaVu Sans",fontsize=11];
+ edge [fontname="DejaVu Sans",fontsize=10];
+ C [label="Client POST /predict"];
+ G [label="Child process: authentication, route, schema"];
+ P [label="Read-only fixed Pipeline\n3 input features -> predictions"];
+ E [label="401 / 404 / 400 error"];
+ L [label="Record POST counter and JSONL timing"];
+ R [label="Send JSON response"];
+ C -> G; G -> P [label="Valid"]; G -> E [label="Rejected"];
+ P -> L; E -> L; L -> R;
+}

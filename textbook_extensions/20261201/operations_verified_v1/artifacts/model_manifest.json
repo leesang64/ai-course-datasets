@@ -1,0 +1,9 @@
+{
+  "sha256": "7bcc8e040b4d60ca8cd830d4a3a1f6cdd4c08bcf03060336c12756edef8bb27c",
+  "columns": [
+    "x0",
+    "x1",
+    "x2"
+  ],
+  "source": "previous original synthetic-course Ridge pipeline; no refit"
+}
