@@ -1,0 +1,4 @@
+digraph G { rankdir=TB;node[shape=box,fontname="DejaVu Sans",fontsize=14];
+ A[label="Start with BOS"];B[label="Select row and softmax"];C[label="Sample next token"];D[shape=diamond,label="EOS?"];E[shape=diamond,label="8 tokens?"];F[label="Return text"];
+ A->B;B->C;C->D;D->F[label="Yes"];D->E[label="No"];E->F[label="Yes"];E->B[label="No: use sampled token"];
+}
