@@ -1,0 +1,41 @@
+[
+  {
+    "file_name": "ch07/metric_averages.ipynb",
+    "project": "PythonAITextbook",
+    "version": "20261201-1654",
+    "experiment_id": "inprocess-kernel-validation-v1",
+    "created_date": "2026-12-01",
+    "bytes": 175922,
+    "sha256": "3d87dc3debafe40b78a8fd5e8b48fb0f72063880fcba70302215c034fea0ab64",
+    "source": "previously published original textbook educational material; actual in-process kernel outputs",
+    "license": "existing user-authorized publication; no additional open-source license",
+    "visibility": "public",
+    "original_location": "textbook_extensions/20261201/kernel_verified_v1/ch07/metric_averages.ipynb"
+  },
+  {
+    "file_name": "ch12/tiny_bigram.ipynb",
+    "project": "PythonAITextbook",
+    "version": "20261201-1654",
+    "experiment_id": "inprocess-kernel-validation-v1",
+    "created_date": "2026-12-01",
+    "bytes": 184002,
+    "sha256": "feccda6c2bc4c245dacff59499e48cef7fb92eb0e0c3f74c5f44bf83b86dd7f3",
+    "source": "previously published original textbook educational material; actual in-process kernel outputs",
+    "license": "existing user-authorized publication; no additional open-source license",
+    "visibility": "public",
+    "original_location": "textbook_extensions/20261201/kernel_verified_v1/ch12/tiny_bigram.ipynb"
+  },
+  {
+    "file_name": "README.md",
+    "project": "PythonAITextbook",
+    "version": "20261201-1654",
+    "experiment_id": "inprocess-kernel-validation-v1",
+    "created_date": "2026-12-01",
+    "bytes": 2006,
+    "sha256": "dc2f83958f848844bfe8f8f66797d28eca5a268a34047c1a7776975bfa941310",
+    "source": "previously published original textbook educational material; actual in-process kernel outputs",
+    "license": "existing user-authorized publication; no additional open-source license",
+    "visibility": "public",
+    "original_location": "textbook_extensions/20261201/kernel_verified_v1/README.md"
+  }
+]
