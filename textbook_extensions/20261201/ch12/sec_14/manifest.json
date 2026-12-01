@@ -1,0 +1,98 @@
+[
+  {
+    "file_name": "README.md",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 1797,
+    "sha256": "f642509acb956e758f82b61c95ddb61d9432809583b95b9fafc98bbd2bef7154",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "generation_flow.dot",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 361,
+    "sha256": "2d9fafea9be82badb33941db4ef2a9d33a4ad17a0afc49970721430f1f1379eb",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "generation_flow.mmd",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 267,
+    "sha256": "45a0103b6dbe80e3f683d1e9e4e249ecc00cbb718b052a29c44d07f6d602b7a3",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "generation_flow.svg",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 4594,
+    "sha256": "7cb91df69165d9975d18076cad3df982472f99ef280f07931594465e30e6522a",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "tiny_bigram.ipynb",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 183852,
+    "sha256": "7c40f3f1b1576e325c5b58574a4ef1e3dbe3f9e88a0fdfede0f7d998b0f6abdc",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "tiny_bigram.py",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 4209,
+    "sha256": "729fcf7bb41bcf17e0ad1e2aa6747463f9c5ae72884147721778b5f1d22f2d6f",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "results/results.json",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 10874,
+    "sha256": "a3da2062dcc8029013a986f7e363b20a1fb5e372b6e6678016da45ae4df808b8",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  },
+  {
+    "file_name": "results/bigram_results.svg",
+    "version": "20261201-1455",
+    "experiment_id": "ch12-sec14-tiny-bigram-v1",
+    "created_date": "2026-12-01",
+    "source": "original educational corpus/code and measured CPU output",
+    "bytes": 38337,
+    "sha256": "234666daac3268953dc931a1f2adb8d0e7d5ca95cda17bff022b60f585bc7bdc",
+    "license": "original user-authorized publication; no separate open-source license",
+    "visibility": "public",
+    "original_location": "textbook ch12/sec14 supplement"
+  }
+]
