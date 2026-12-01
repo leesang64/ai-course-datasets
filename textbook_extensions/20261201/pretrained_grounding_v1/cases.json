@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is the Friday closing time for the Orion classroom?",
+    "expected_doc": "D1",
+    "accepted": [
+      "18:30",
+      "6:30"
+    ]
+  },
+  {
+    "id": "Q2",
+    "question": "How long is the loan period for a sensor kit in the Orion classroom?",
+    "expected_doc": "D2",
+    "accepted": [
+      "9 days",
+      "nine days"
+    ]
+  },
+  {
+    "id": "Q3",
+    "question": "What is the password of the telescope?",
+    "expected_doc": null,
+    "accepted": []
+  }
+]

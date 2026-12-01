@@ -1,0 +1,6 @@
+transformers==4.57.1
+sentencepiece==0.2.3
+numpy==2.5.5
+scikit-learn==1.8.0
+matplotlib
+IPython

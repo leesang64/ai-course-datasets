@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "Q1",
+    "source_id": "D1",
+    "tagged_answer": "[D1]",
+    "plain_prompt": "Read the context and answer the question. If the context does not give the answer, answer NOT_FOUND.\nContext: For the Orion classroom, the Friday closing time is 18:30.\nQuestion: What is the Friday closing time for the Orion classroom?\nAnswer:",
+    "plain": {
+      "answer": "18:30",
+      "input_ids_shape": [
+        1,
+        58
+      ],
+      "output_ids_shape": [
+        1,
+        5
+      ],
+      "elapsed_seconds": 0.10379980799996247,
+      "accepted_phrase_present": true
+    },
+    "only_removed_marker": "[D1] "
+  },
+  {
+    "case_id": "Q2",
+    "source_id": "D2",
+    "tagged_answer": "9 days",
+    "plain_prompt": "Read the context and answer the question. If the context does not give the answer, answer NOT_FOUND.\nContext: For the Orion classroom, the loan period for a sensor kit is 9 days.\nQuestion: How long is the loan period for a sensor kit in the Orion classroom?\nAnswer:",
+    "plain": {
+      "answer": "9 days",
+      "input_ids_shape": [
+        1,
+        66
+      ],
+      "output_ids_shape": [
+        1,
+        4
+      ],
+      "elapsed_seconds": 0.09396367600004396,
+      "accepted_phrase_present": true
+    },
+    "only_removed_marker": "[D2] "
+  }
+]

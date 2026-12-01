@@ -1,0 +1,146 @@
+{
+  "model_id": "google/flan-t5-small",
+  "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "device": "cpu",
+  "seed": 42,
+  "training_performed": false,
+  "threshold": 0.1,
+  "rows": [
+    {
+      "id": "Q1",
+      "question": "What is the Friday closing time for the Orion classroom?",
+      "expected_doc": "D1",
+      "accepted": [
+        "18:30",
+        "6:30"
+      ],
+      "retrieved_id": "D1",
+      "retrieval_score": 0.8216786888188693,
+      "supported": true,
+      "source_id": "D1",
+      "baseline_prompt": "Answer the question.\nQuestion: What is the Friday closing time for the Orion classroom?\nAnswer:",
+      "grounded_prompt": "Read the context and answer the question. If the context does not give the answer, answer NOT_FOUND.\nContext: [D1] For the Orion classroom, the Friday closing time is 18:30.\nQuestion: What is the Friday closing time for the Orion classroom?\nAnswer:",
+      "baseline": {
+        "answer": "6:00",
+        "input_ids_shape": [
+          1,
+          21
+        ],
+        "output_ids_shape": [
+          1,
+          4
+        ],
+        "elapsed_seconds": 0.1212541700000429,
+        "accepted_phrase_present": false
+      },
+      "grounded": {
+        "answer": "[D1]",
+        "input_ids_shape": [
+          1,
+          62
+        ],
+        "output_ids_shape": [
+          1,
+          6
+        ],
+        "elapsed_seconds": 0.15115755900001204,
+        "accepted_phrase_present": false
+      },
+      "retrieved_expected_document": true
+    },
+    {
+      "id": "Q2",
+      "question": "How long is the loan period for a sensor kit in the Orion classroom?",
+      "expected_doc": "D2",
+      "accepted": [
+        "9 days",
+        "nine days"
+      ],
+      "retrieved_id": "D2",
+      "retrieval_score": 0.9151928396953006,
+      "supported": true,
+      "source_id": "D2",
+      "baseline_prompt": "Answer the question.\nQuestion: How long is the loan period for a sensor kit in the Orion classroom?\nAnswer:",
+      "grounded_prompt": "Read the context and answer the question. If the context does not give the answer, answer NOT_FOUND.\nContext: [D2] For the Orion classroom, the loan period for a sensor kit is 9 days.\nQuestion: How long is the loan period for a sensor kit in the Orion classroom?\nAnswer:",
+      "baseline": {
+        "answer": "a year",
+        "input_ids_shape": [
+          1,
+          26
+        ],
+        "output_ids_shape": [
+          1,
+          5
+        ],
+        "elapsed_seconds": 0.11175461300001643,
+        "accepted_phrase_present": false
+      },
+      "grounded": {
+        "answer": "9 days",
+        "input_ids_shape": [
+          1,
+          70
+        ],
+        "output_ids_shape": [
+          1,
+          4
+        ],
+        "elapsed_seconds": 0.09072548200003894,
+        "accepted_phrase_present": true
+      },
+      "retrieved_expected_document": true
+    },
+    {
+      "id": "Q3",
+      "question": "What is the password of the telescope?",
+      "expected_doc": null,
+      "accepted": [],
+      "retrieved_id": "D1",
+      "retrieval_score": 0.0,
+      "supported": false,
+      "source_id": null,
+      "baseline_prompt": "Answer the question.\nQuestion: What is the password of the telescope?\nAnswer:",
+      "grounded_prompt": null,
+      "baseline": {
+        "answer": "symphony",
+        "input_ids_shape": [
+          1,
+          17
+        ],
+        "output_ids_shape": [
+          1,
+          8
+        ],
+        "elapsed_seconds": 0.1609440629999881,
+        "accepted_phrase_present": false
+      },
+      "grounded": {
+        "answer": "NOT_FOUND",
+        "model_called": false,
+        "accepted_phrase_present": false
+      },
+      "retrieved_expected_document": true
+    }
+  ],
+  "model_files": [
+    {
+      "file_name": "config.json",
+      "sha256": "439aa0fecf5a5546a1def68b1fc45e538e2c94528ce805378daf091e2bf6e4de",
+      "bytes": 1401
+    },
+    {
+      "file_name": "model.safetensors",
+      "sha256": "495fa51e204676f1a857a9fc13c4c89f3f5ba9f480b898cebca02add25e6d749",
+      "bytes": 307867048
+    },
+    {
+      "file_name": "tokenizer.json",
+      "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a",
+      "bytes": 2424064
+    }
+  ],
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.1"
+  }
+}

@@ -1,0 +1,15 @@
+digraph G {
+ rankdir=TB;
+ node [shape=box,fontname="DejaVu Sans",fontsize=11,color=black];
+ edge [fontname="DejaVu Sans",fontsize=10,color=black];
+ Q [label="Fixed question"];
+ R [label="TF-IDF top-1 retrieval"];
+ C [shape=diamond,label="Score >= 0.1?"];
+ G [label="Same model with context"];
+ B [label="Model without context"];
+ A [label="Record raw answers and source metadata"];
+ N [label="Program returns NOT_FOUND\nNo model call"];
+ Q -> R; Q -> B; R -> C;
+ C -> G [label="Yes"]; C -> N [label="No"];
+ G -> A; B -> A; N -> A;
+}
