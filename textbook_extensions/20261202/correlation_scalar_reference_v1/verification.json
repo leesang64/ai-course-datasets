@@ -1,0 +1,61 @@
+{
+  "source_csv_sha256": "be57a9e1516719275f8191803cf2585b9e85f36c7ab4fa962a17ecfb45337c79",
+  "source_csv_bytes": 374,
+  "source_url": "https://github.com/leesang64/ai-course-datasets/blob/b5aef0708c92b1cf665d1898e335d42e863e1de5/textbook_extensions/20261016/ch11/data/image.csv",
+  "input_shape": [
+    12,
+    12
+  ],
+  "numpy": "2.3.5",
+  "checks": [
+    {
+      "condition": "original",
+      "feature_elements": 100,
+      "pool_elements": 25,
+      "feature_max_abs_diff": 0.0,
+      "pool_max_abs_diff": 0.0,
+      "feature_0_4": 4.0,
+      "feature_shape": [
+        10,
+        10
+      ],
+      "pool_shape": [
+        5,
+        5
+      ]
+    },
+    {
+      "condition": "reversed",
+      "feature_elements": 100,
+      "pool_elements": 25,
+      "feature_max_abs_diff": 0.0,
+      "pool_max_abs_diff": 0.0,
+      "feature_0_4": -4.0,
+      "feature_shape": [
+        10,
+        10
+      ],
+      "pool_shape": [
+        5,
+        5
+      ]
+    },
+    {
+      "condition": "negative",
+      "feature_elements": 100,
+      "pool_elements": 25,
+      "feature_max_abs_diff": 0.0,
+      "pool_max_abs_diff": 0.0,
+      "feature_0_4": -4.0,
+      "feature_shape": [
+        10,
+        10
+      ],
+      "pool_shape": [
+        5,
+        5
+      ]
+    }
+  ],
+  "scope": "Actual fixed educational CSV; numeric operator and pooling validation only; not trained CNN, accuracy or independent Jupyter Run All."
+}
