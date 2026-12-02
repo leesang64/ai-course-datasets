@@ -1,0 +1,30 @@
+{
+  "scatter_points": 180,
+  "scatter_coordinates_and_styles_identical": true,
+  "all_svg_content_except_four_tick_groups_identical": true,
+  "tick_labels": [
+    "50000",
+    "150000",
+    "250000",
+    "350000",
+    "450000"
+  ],
+  "data_scale_changed": false,
+  "insert_inches": [
+    6,
+    4
+  ],
+  "pixel_dimensions": [
+    3600,
+    2400
+  ],
+  "effective_dpi_at_insert_size": [
+    600,
+    600
+  ],
+  "source_sha256": "c7e156386af5506d593a0a3cbb0733180dec304372410871a492fd3f4459f795",
+  "svg_sha256": "942ce71116fb57b92422dcde2802e3933eb1c28f13d8bd83dffc2c07dce9fe5d",
+  "png_sha256": "b746e95ee0e2e2dd271e0cdb99f17f7788ade11d095af993cac0c05eb04e3a88",
+  "model_refitting": false,
+  "new_performance_measurements": false
+}
