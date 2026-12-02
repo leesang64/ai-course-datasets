@@ -1,0 +1,32 @@
+{
+  "input_sha256": "5e169c1d25ee11316b139aa3f3f9b43007d8761d69961f8357f2b5cfad2bfabe",
+  "item_count": 8,
+  "cases": [
+    {
+      "capacity": 12,
+      "dynamic_programming_optimum": 31
+    },
+    {
+      "capacity": 15,
+      "dynamic_programming_optimum": 38
+    }
+  ],
+  "printed_chromosome": {
+    "bits": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "weight": 15,
+    "value": 38,
+    "feasible_at_capacity_15": true,
+    "matches_dp_optimum": true
+  },
+  "new_ga_execution": false,
+  "scope": "two capacities and one printed chromosome; not GA convergence or seed robustness"
+}
